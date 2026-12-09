@@ -1,8 +1,8 @@
 schema_version: 1
 
 context:
-  version: "1.27.4"
-  build: 2
+  version: "1.27.5"
+  build: 0
 
 recipe:
   name: go-${{ go_variant_str }}-split
@@ -10,7 +10,7 @@ recipe:
 
 source:
   - url: https://dl.google.com/go/go${{ version }}.src.tar.gz
-    sha256: 73cfb8571aec0c01177687db87163d46aa20e9779672772891aa17654d9a6099
+    sha256: 72b8bac669666b1a72706f0703babf8936f316183afd4cdc479adb2a59b34779
     target_directory: go
     patches:
       # Please see patches/README.md for more details
